@@ -4,7 +4,7 @@
 This project demonstrates advanced JavaScript proficiency through a series of logical problem-solving tasks and the creation of a interactive, styled Countdown Timer. Building on the DOM manipulation skills, this version introduces complex state management, interval handling, and advanced CSS animations including floating background elements.
 
 ## Implementation Details
-* **Logics:** Developed logics for finding the second largest element (Task 1), filtering unique values without using high-level built-in sorting methods(Task 2) and finding Student with highest aggregate marks as per given student data (Task 3).
+* **Logics:** Developed logics for finding the second largest element (Task 1), filtering unique values without using high-level built-in sorting methods(Task 2) and finding Student with highest aggregate marks as per given student data. (Task 3).
 * **HTML5:** Used semantic elements for structure and unique ID attributes for efficient JavaScript DOM targeting and task integration.
 * **CSS3:** Used for custom styling the Countdown timer page.(Task 4)
 * **JavaScript (ES6):** Utilized `setInterval` for the 60-minute countdown engine, template literals for dynamic display updates, and robust state handling to manage Start, Pause, and Reset functionality (Task 4).
